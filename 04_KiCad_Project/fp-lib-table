@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MJ_Gate")(type "KiCad")(uri "${KIPRJMOD}/MJ_Gate.pretty")(options "")(descr "MJ gate controller project footprints"))
+)

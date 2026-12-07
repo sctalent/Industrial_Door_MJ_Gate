@@ -1,0 +1,14 @@
+** Drc report for MJ_Gate_Controller_Rev1_6.kicad_pcb **
+** Created on 2026-11-19T15:26:28+0100 **
+
+** Found 1 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error (excluded)
+    @(43.6000 mm, 71.2000 mm): Footprint H1
+    @(46.4500 mm, 57.6000 mm): Footprint J3
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

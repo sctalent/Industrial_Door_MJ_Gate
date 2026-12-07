@@ -1,0 +1,623 @@
+ERC report (2026-11-19T15:26:29+0100, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(81.2800 mm, 50.8000 mm): Symbol TVS1 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(182.8800 mm, 50.8000 mm): Symbol Z1 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(157.4800 mm, 50.8000 mm): Symbol R1 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(132.0800 mm, 50.8000 mm): Symbol D2 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(106.6800 mm, 50.8000 mm): Symbol C1 [CP]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(55.8800 mm, 50.8000 mm): Symbol D1 [D_TO277A]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(30.4800 mm, 50.8000 mm): Symbol F1 [Fuse]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(30.4800 mm, 127.0000 mm): Symbol R2 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(55.8800 mm, 127.0000 mm): Symbol D3 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(81.2800 mm, 127.0000 mm): Symbol R3 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(345.4400 mm, 50.8000 mm): Symbol J3 [Conn_Coax]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(233.6800 mm, 50.8000 mm): Symbol C3 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(368.3000 mm, 203.2000 mm): Symbol U1 [CD4541]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(208.2800 mm, 203.2000 mm): Symbol D6 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(233.6800 mm, 203.2000 mm): Symbol C7 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(208.2800 mm, 50.8000 mm): Symbol C2 [CP]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(210.8200 mm, 127.0000 mm): Symbol R5 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(182.8800 mm, 203.2000 mm): Symbol D5 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(157.4800 mm, 203.2000 mm): Symbol R8 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(411.4800 mm, 50.8000 mm): Symbol TPA1 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(436.8800 mm, 50.8000 mm): Symbol TPA2 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(185.4200 mm, 127.0000 mm): Symbol Q1 [Q_NMOS]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(157.4800 mm, 127.0000 mm): Symbol C4 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(106.6800 mm, 127.0000 mm): Symbol D4 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(132.0800 mm, 127.0000 mm): Symbol R4 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(190.5000 mm, 279.4000 mm): Symbol C8 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(215.9000 mm, 279.4000 mm): Symbol C9 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(241.3000 mm, 279.4000 mm): Symbol R10 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(30.4800 mm, 203.2000 mm): Symbol R6 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(55.8800 mm, 203.2000 mm): Symbol RV1 [R_Trim]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(76.2000 mm, 279.4000 mm): Symbol U2 [CD4013]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(81.2800 mm, 203.2000 mm): Symbol C5 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(106.6800 mm, 203.2000 mm): Symbol C6 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(132.0800 mm, 203.2000 mm): Symbol R7 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(30.4800 mm, 355.6000 mm): Symbol R13 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(55.8800 mm, 355.6000 mm): Symbol Z2 [D_Zener_SOT23]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(109.2200 mm, 355.6000 mm): Symbol R14 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(187.9600 mm, 355.6000 mm): Symbol D11 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(213.3600 mm, 355.6000 mm): Symbol R17 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(162.5600 mm, 355.6000 mm): Symbol D10 [D_TO277A]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(83.8200 mm, 355.6000 mm): Symbol Q3 [Q_PMOS]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(137.1600 mm, 355.6000 mm): Symbol Q4 [Q_NMOS]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(292.1000 mm, 279.4000 mm): Symbol R9 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(266.7000 mm, 279.4000 mm): Symbol D7 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(317.5000 mm, 279.4000 mm): Symbol SW1 [SW_Push]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(342.9000 mm, 279.4000 mm): Symbol R11 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(254.0000 mm, 484.4400 mm): Symbol TVS4 [D]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(254.0000 mm, 480.6300 mm): Symbol TVS4 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(254.0000 mm, 480.6300 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(254.0000 mm, 488.2500 mm): Vertical Wire, length 5.0800 mm
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(368.3000 mm, 279.4000 mm): Symbol D8 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(421.6400 mm, 279.4000 mm): Symbol R12 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(447.0400 mm, 279.4000 mm): Symbol D9 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(396.2400 mm, 279.4000 mm): Symbol Q2 [Q_NMOS]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(492.7600 mm, 558.8000 mm): Symbol TP15 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(492.7600 mm, 520.0000 mm): Symbol J_SNS [Conn_6_Sensors]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(482.6000 mm, 484.4400 mm): Symbol TVS10 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(457.2000 mm, 558.8000 mm): Symbol TP14 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(426.7200 mm, 527.6200 mm): Horizontal Wire, length 5.0800 mm
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(444.5000 mm, 484.4400 mm): Symbol TVS9 [D]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(444.5000 mm, 480.6300 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(444.5000 mm, 488.2500 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(444.5000 mm, 480.6300 mm): Symbol TVS9 Pin 1 [K, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(243.8400 mm, 558.8000 mm): Symbol TP8 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(256.5400 mm, 535.0000 mm): Symbol J_VLV2 [Conn_2_ValveGND]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(269.2400 mm, 536.2700 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(269.2400 mm, 533.7300 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(269.2400 mm, 533.7300 mm): Symbol J_VLV2 Pin 1 [GND, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(269.2400 mm, 517.4600 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(269.2400 mm, 520.0000 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(269.2400 mm, 517.4600 mm): Symbol J_VLV1 Pin 1 [VALVE_UP, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(292.1000 mm, 484.4400 mm): Symbol TVS5 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(330.2000 mm, 484.4400 mm): Symbol TVS6 [D]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(292.1000 mm, 488.2500 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(330.2000 mm, 480.6300 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(330.2000 mm, 488.2500 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(292.1000 mm, 480.6300 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(292.1000 mm, 480.6300 mm): Symbol TVS5 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(330.2000 mm, 480.6300 mm): Symbol TVS6 Pin 1 [K, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(256.5400 mm, 520.0000 mm): Symbol J_VLV1 [Conn_3_Valves]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(426.7200 mm, 514.9200 mm): Symbol J_CTL Pin 1 [UP, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(426.7200 mm, 514.9200 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(426.7200 mm, 517.4600 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(406.4000 mm, 480.6300 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(406.4000 mm, 488.2500 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(406.4000 mm, 480.6300 mm): Symbol TVS8 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(426.7200 mm, 520.0000 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(426.7200 mm, 522.5400 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(426.7200 mm, 525.0800 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(368.3000 mm, 480.6300 mm): Symbol TVS7 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(368.3000 mm, 480.6300 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(368.3000 mm, 488.2500 mm): Vertical Wire, length 5.0800 mm
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(279.4000 mm, 558.8000 mm): Symbol TP9 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(314.9600 mm, 558.8000 mm): Symbol TP10 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(335.2800 mm, 520.0000 mm): Symbol J_LIM1 [Conn_4_Limits]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(335.2800 mm, 535.0000 mm): Symbol J_LIM2 [Conn_2_LimitCOM]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(347.9800 mm, 521.2700 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(347.9800 mm, 518.7300 mm): Symbol J_LIM1 Pin 1 [U-LIM, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(347.9800 mm, 533.7300 mm): Symbol J_LIM2 Pin 1 [COM1_NC, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(347.9800 mm, 533.7300 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(347.9800 mm, 536.2700 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(347.9800 mm, 518.7300 mm): Horizontal Wire, length 5.0800 mm
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(368.3000 mm, 484.4400 mm): Symbol TVS7 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(406.4000 mm, 484.4400 mm): Symbol TVS8 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(386.0800 mm, 558.8000 mm): Symbol TP12 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(350.5200 mm, 558.8000 mm): Symbol TP11 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(421.6400 mm, 558.8000 mm): Symbol TP13 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(414.0200 mm, 520.0000 mm): Symbol J_CTL [Conn_6_Controls]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(482.6000 mm, 480.6300 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(482.6000 mm, 488.2500 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(482.6000 mm, 480.6300 mm): Symbol TVS10 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(505.4600 mm, 528.8900 mm): Horizontal Wire, length 5.0800 mm
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(563.8800 mm, 558.8000 mm): Symbol TP17 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(599.4400 mm, 558.8000 mm): Symbol TP18 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(528.3200 mm, 558.8000 mm): Symbol TP16 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(505.4600 mm, 516.1900 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(505.4600 mm, 518.7300 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(505.4600 mm, 521.2700 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(505.4600 mm, 523.8100 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(505.4600 mm, 526.3500 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(505.4600 mm, 516.1900 mm): Symbol J_SNS Pin 1 [SNS1, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(645.1600 mm, 391.1600 mm): Symbol RV2 [R_Trim]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(660.4000 mm, 381.0000 mm): Symbol Q7 [Q_PMOS_SOT23]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(655.3200 mm, 375.9200 mm): Symbol C13 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(645.1600 mm, 375.9200 mm): Symbol R31 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(660.4000 mm, 365.7600 mm): Symbol R27 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(675.6400 mm, 381.0000 mm): Symbol Q8 [Q_PMOS_SOT23]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(726.4400 mm, 320.0400 mm): Symbol R19 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(734.0600 mm, 320.0400 mm): Symbol R20 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(741.6800 mm, 320.0400 mm): Symbol R21 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(741.6800 mm, 360.6800 mm): Symbol DS1 [Display_3dig_CA]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(716.2800 mm, 386.0800 mm): Symbol TP19 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(726.4400 mm, 386.0800 mm): Symbol TP20 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(736.6000 mm, 386.0800 mm): Symbol TP21 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(645.1600 mm, 335.2800 mm): Symbol C10 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(675.6400 mm, 365.7600 mm): Symbol R28 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(690.8800 mm, 335.2800 mm): Symbol U3 [CH32V003A4M6]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(675.6400 mm, 335.2800 mm): Symbol C11 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(690.8800 mm, 365.7600 mm): Symbol R29 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(645.1600 mm, 360.6800 mm): Symbol R30 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(660.4000 mm, 320.0400 mm): Symbol U4 [LDO_78L05]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(779.7800 mm, 320.0400 mm): Symbol R26 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(749.3000 mm, 320.0400 mm): Symbol R22 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(756.9200 mm, 320.0400 mm): Symbol R23 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(764.5400 mm, 320.0400 mm): Symbol R24 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(772.1600 mm, 320.0400 mm): Symbol R25 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(670.5600 mm, 350.5200 mm): Symbol C12 [C]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(690.8800 mm, 381.0000 mm): Symbol Q9 [Q_PMOS_SOT23]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(30.4800 mm, 431.8000 mm): Symbol R15 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(83.8200 mm, 431.8000 mm): Symbol Q5 [Q_PMOS]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(137.1600 mm, 431.8000 mm): Symbol Q6 [Q_NMOS]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(55.8800 mm, 431.8000 mm): Symbol Z3 [D_Zener_SOT23]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(109.2200 mm, 431.8000 mm): Symbol R16 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(162.5600 mm, 431.8000 mm): Symbol D12 [D_TO277A]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(187.9600 mm, 431.8000 mm): Symbol D13 [D]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(213.3600 mm, 431.8000 mm): Symbol R18 [R]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(73.6600 mm, 513.6500 mm): Symbol J_HDR3 [Conn_2_Term]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(73.6600 mm, 518.7300 mm): Symbol J_HDR4 [Conn_2_Term]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 511.1100 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 500.9500 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 503.4900 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 513.6500 mm): Symbol J_HDR3 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 513.6500 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 516.1900 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 518.7300 mm): Symbol J_HDR4 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 518.7300 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 521.2700 mm): Horizontal Wire, length 5.0800 mm
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(73.6600 mm, 508.5700 mm): Symbol J_HDR2 [Conn_2_Term]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(73.6600 mm, 503.4900 mm): Symbol J_HDR1 [Conn_2_Term]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 506.0300 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 508.5700 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 508.5700 mm): Symbol J_HDR2 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 503.4900 mm): Symbol J_HDR1 Pin 1 [1, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(73.6600 mm, 523.8100 mm): Symbol J_HDR5 [Conn_2_Term]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 523.8100 mm): Symbol J_HDR5 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 523.8100 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 526.3500 mm): Horizontal Wire, length 5.0800 mm
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(137.1600 mm, 558.8000 mm): Symbol TP5 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(101.6000 mm, 558.8000 mm): Symbol TP4 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(172.7200 mm, 558.8000 mm): Symbol TP6 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(73.6600 mm, 539.0500 mm): Symbol J_HDR8 [Conn_2_Term]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(66.0400 mm, 558.8000 mm): Symbol TP3 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 539.0500 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 539.0500 mm): Symbol J_HDR8 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 528.8900 mm): Horizontal Wire, length 5.0800 mm
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(30.4800 mm, 558.8000 mm): Symbol TP2 [TestPoint]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(73.6600 mm, 528.8900 mm): Symbol J_HDR6 [Conn_2_Term]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(73.6600 mm, 533.9700 mm): Symbol J_HDR7 [Conn_2_Term]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 531.4300 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 533.9700 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 536.5100 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 528.8900 mm): Symbol J_HDR6 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(73.6600 mm, 533.9700 mm): Symbol J_HDR7 Pin 1 [1, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(208.2800 mm, 558.8000 mm): Symbol TP7 [TestPoint]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(190.5000 mm, 521.2700 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(190.5000 mm, 518.7300 mm): Symbol J_PWR Pin 1 [+12V_BATT, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(215.9000 mm, 484.4400 mm): Symbol TVS3 [D]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(215.9000 mm, 480.6300 mm): Symbol TVS3 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(215.9000 mm, 480.6300 mm): Vertical Wire, length 5.0800 mm
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(177.8000 mm, 520.0000 mm): Symbol J_PWR [Conn_2_Power]
+[lib_symbol_issues]: The current configuration does not include the library 'MJ'
+    ; warning
+    @(177.8000 mm, 484.4400 mm): Symbol TVS2 [D]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(190.5000 mm, 518.7300 mm): Horizontal Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(177.8000 mm, 488.2500 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(177.8000 mm, 480.6300 mm): Symbol TVS2 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(177.8000 mm, 480.6300 mm): Vertical Wire, length 5.0800 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(215.9000 mm, 488.2500 mm): Vertical Wire, length 5.0800 mm
+
+ ** ERC messages: 206  Errors 0  Warnings 206

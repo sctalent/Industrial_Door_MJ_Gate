@@ -1,0 +1,270 @@
+(footprint "TerminalBlock_DORABO_DB142V_1x02_P5.08mm_Vertical"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "DORABO DB142V-5.08-2P top-entry push-button spring terminal block, 2 poles, pitch 5.08mm, 2 pins/pole 7.62mm apart, drill 1.35mm (vendor drawing DB142V-5.08-XXP-C). Button lip (F.Fab) overhangs +Y by 3.2mm from 8mm above the board.")
+	(tags "THT terminal block spring push-button 5.08mm DB142V 2-pole")
+	(property "Reference" "REF**"
+		(at 1.13 -10.6 0)
+		(layer "F.SilkS")
+		(uuid "3d84e88a-3889-4c2e-b01e-c380ec85d80c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TerminalBlock_DORABO_DB142V_1x02_P5.08mm_Vertical"
+		(at 1.13 6.1 0)
+		(layer "F.Fab")
+		(uuid "db4e1ff2-06d7-48e4-9a0a-d46768869d28")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6f931117-98e4-45b5-8d89-8c623e234e48")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a660551-ffa2-4d56-aad9-40b41b557d30")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d82dc477-cb8c-4300-b084-6020b0cbc951")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5.14 1.42)
+		(end 7.4 1.42)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51b39f36-f5dc-46b8-a5fe-d413908e4220")
+	)
+	(fp_line
+		(start -5.14 -8.4)
+		(end -5.14 1.42)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f7d6b92-d267-4c73-a791-c5307cc5c4ac")
+	)
+	(fp_line
+		(start 7.4 -8.4)
+		(end 7.4 1.42)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9e2ae5b1-e0f8-4645-b1dd-4ed882281483")
+	)
+	(fp_line
+		(start -5.64 -1.2)
+		(end -5.64 1.2)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "64b8ee41-f670-4d91-9de5-98a8126208d3")
+	)
+	(fp_line
+		(start -5.22 -9)
+		(end 7.48 -9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "72b5d60d-9a3f-4f8f-99db-ee6ad4c88bc5")
+	)
+	(fp_line
+		(start 7.48 -9)
+		(end 7.48 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f363d966-a7e6-474e-be11-babd4d35ef4e")
+	)
+	(fp_line
+		(start 7.48 1.5)
+		(end -5.22 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7e4f476b-6987-4e4c-a024-e0b5ba3ae803")
+	)
+	(fp_line
+		(start -5.22 1.5)
+		(end -5.22 -9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2d487b9f-869d-442d-b74f-ac882e02d60b")
+	)
+	(fp_line
+		(start -2.68 1.5)
+		(end 7.48 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6189e866-991d-4eda-bcb8-44f934674310")
+	)
+	(fp_line
+		(start 7.48 1.5)
+		(end 7.48 4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "edf44e9b-3dd5-41d9-b930-ad8660fd3e8c")
+	)
+	(fp_line
+		(start 7.48 4.7)
+		(end -2.68 4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c737e463-9744-447d-a451-9cd1a5a02da7")
+	)
+	(fp_line
+		(start -2.68 4.7)
+		(end -2.68 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4963e5aa-7693-489c-98be-c253178e9b64")
+	)
+	(fp_line
+		(start -5.47 -9.1)
+		(end 7.73 -9.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cbcb4acb-28c9-402c-b2e5-3307cd462ebf")
+	)
+	(fp_line
+		(start 7.73 -9.1)
+		(end 7.73 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "85761411-9728-44e9-82c6-94fe8826f100")
+	)
+	(fp_line
+		(start 7.73 1.75)
+		(end -5.47 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "63609114-594e-4da3-b98b-0e8515585be5")
+	)
+	(fp_line
+		(start -5.47 1.75)
+		(end -5.47 -9.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "055f085d-302a-4c29-83a1-88d330126855")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.13 -3.75 0)
+		(layer "F.Fab")
+		(uuid "1e07846c-53d2-48d5-a167-3cf6a25c18f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.2 2.2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1c6d71e6-8b37-4cbd-ada6-c65a3c5bdfa9")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -7.62)
+		(size 2.2 2.2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fd9ba3f5-6d66-4d97-914a-ab56c2953892")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 2.2 2.2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7b933270-c795-4e32-a688-6dcf6913419c")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 -7.62)
+		(size 2.2 2.2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1e8aca74-8ccb-4afe-800b-f6e1a0625be0")
+	)
+)
